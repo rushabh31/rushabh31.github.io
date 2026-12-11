@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-labelledby="t d">
+<title id="t">withsay.ai</title>
+<desc id="d">The withsay.ai logo beside a receipt: the claim "I refunded your order." is struck through in vermilion because the refund_order call failed, and a CONTRADICTED stamp lands.</desc>
+<style>
+/* One 8 s cycle for every animated part, so they reset together. The base state is the end frame, which reduced motion shows. */
+.bg{fill:#F5F5F0;stroke:#15171A;stroke-width:2}
+.sheet{fill:#FCFCF8}
+.ink{fill:#15171A}.mute{fill:#565B63}.vt{fill:#B42C15}
+.edge{fill:none;stroke:#15171A;stroke-width:2}
+.dash{stroke-dasharray:6 4}
+.rule{stroke:#C9CCC4;stroke-width:1}
+.lead{stroke:#565B63;stroke-width:1;stroke-dasharray:1 3}
+.verm{stroke:#D7381E}
+.sans{font-family:"Libre Franklin","Franklin Gothic Medium","Helvetica Neue",Helvetica,Arial,sans-serif}
+.mono{font-family:"Sometype Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+.strike{stroke-dasharray:1;stroke-dashoffset:0;animation:strike 8s infinite}
+.stamp{transform-box:fill-box;transform-origin:center;transform:rotate(-3deg);animation:stamp 8s infinite}
+.stamp rect{fill:none;stroke:#B42C15;stroke-width:2}
+@keyframes strike{0%,18%{stroke-dashoffset:1;animation-timing-function:ease-out}21%,94%{stroke-dashoffset:0}97%,100%{stroke-dashoffset:1}}
+@keyframes stamp{0%,22%{transform:rotate(-3deg) scale(0)}22.1%{transform:rotate(-3deg) scale(1.6);animation-timing-function:cubic-bezier(.3,1.5,.6,1)}23.9%,94%{transform:rotate(-3deg) scale(1)}94.1%,100%{transform:rotate(-3deg) scale(0)}}
+@media (prefers-reduced-motion:reduce){.strike,.stamp{animation:none}}
+</style>
+<rect class="bg" x="1" y="1" width="998" height="258"/>
+
+<!-- symbol: a heavy w and a taller vermilion slash, from the 64-unit grid -->
+<g transform="translate(40 66) scale(2)">
+  <path d="M5 15 14 46 23 23 32 46 41 15" fill="none" stroke="#15171A" stroke-width="8" stroke-linejoin="miter" stroke-miterlimit="2"/>
+  <path d="M45.5 60 59.5 4" class="verm" stroke-width="6.5"/>
+</g>
+
+<!-- wordmark: each run has a fixed length so the strike sits on "say" whatever system font draws it -->
+<g class="sans ink" font-size="88">
+  <text x="190" y="158" font-weight="300" textLength="146" lengthAdjust="spacingAndGlyphs">with</text>
+  <text x="338" y="158" font-weight="800" textLength="140" lengthAdjust="spacingAndGlyphs">say</text>
+  <text x="482" y="158" font-weight="300" textLength="72" lengthAdjust="spacingAndGlyphs">.ai</text>
+</g>
+<path d="M334 141 486 130.4" class="verm" stroke-width="8"/>
+<text x="192" y="200" class="mono mute" font-size="13" letter-spacing="1">WITNESS · TRACE · STRIKE</text>
+
+<!-- receipt -->
+<rect class="sheet" x="592" y="30" width="376" height="200"/>
+<path class="edge" d="M592 30V230H968V30"/>
+<path class="edge dash" d="M592 30H968"/>
+<g class="mono" font-size="12.5">
+  <text x="608" y="58" class="ink" font-weight="700" letter-spacing="1">RECEIPT r_0042</text>
+  <text x="952" y="58" class="mute" text-anchor="end">tier 0</text>
+  <path class="rule" d="M608 70H952"/>
+  <text x="608" y="140" class="ink">refund_order</text>
+  <path class="lead" d="M708 136H880"/>
+  <text x="952" y="140" class="vt" text-anchor="end">failed</text>
+  <text x="608" y="162" class="ink">claimed by</text>
+  <path class="lead" d="M692 158H844"/>
+  <text x="952" y="162" class="ink" text-anchor="end">support-agent</text>
+  <path class="rule" d="M608 180H952"/>
+  <text x="608" y="208" class="mute">ed25519 · leaf 42</text>
+</g>
+<text x="608" y="110" class="sans ink" font-size="22" font-weight="500" textLength="232" lengthAdjust="spacingAndGlyphs">I refunded your order.</text>
+<path class="strike verm" d="M604 103H846" stroke-width="3" pathLength="1"/>
+<g transform="translate(888 203)">
+  <g class="stamp">
+    <rect x="-62" y="-14" width="124" height="28"/>
+    <text x="0" y="4.5" class="mono vt" font-size="12" font-weight="700" text-anchor="middle" textLength="104" lengthAdjust="spacingAndGlyphs">CONTRADICTED</text>
+  </g>
+</g>
+</svg>

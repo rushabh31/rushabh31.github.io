@@ -28,6 +28,7 @@ recommendations come from Rushabh's résumé and profile. Never invent content (
 | `CNAME` | `rushabh.info`. Never change or delete it, or the custom domain breaks. |
 | `css/Chasing.ttf`, `css/BeautyDemo.ttf` | The two display fonts used by `index.html` and `resume.html`. |
 | `images/logo/avatar.png` | Favicon. |
+| `images/projects/` | Each project's animated README banner, dark and light (`*-dark.*`, `*-light.*`), copied from its repo's `assets/`, plus `tandem-*-still.webp`, a still frame of Tandem's GIF shown under reduced motion. `projects.html` shows the one that matches the site theme. |
 | `tailwind.css`, `js/`, the rest of `css/` and `images/` | Assets used only by `old-index.html`. Leave them in place. |
 
 ## Design system
