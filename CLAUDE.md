@@ -21,6 +21,7 @@ recommendations come from Rushabh's résumé and profile. Never invent content (
 | Path | What it is |
 | --- | --- |
 | `index.html` | The homepage. One self-contained file: inline CSS in a single `<style>`, inline JS in a single IIFE `<script>`. This file is the source of truth; there is no build step for it. |
+| `projects.html` | The open source page (Tandem, Ennead AI, Withsay). Self-contained like `index.html`; it holds a copy of the same color token blocks (lines 19 to 48), so update both files when a token changes. See "Open source page" below. |
 | `resume.html` | Interactive résumé page in the same design tokens. Generated (see "Résumé"). |
 | `resume.pdf` | ATS-friendly one-column PDF of the résumé, printed with headless Chromium. Generated. |
 | `old-index.html` | The previous homepage, kept as a backup. Don't edit it, don't link to it from the new page. |
@@ -139,6 +140,17 @@ Counts appear in copy as well as in data. If you add or remove a stop, paper or 
 place that states the count: hero stats, the agent card, the `.fk-meta` lines ("3 degrees",
 "10 stops"), `OBS`, `ROUTES.*.end`, section headings ("14 people", "Nine papers") and the
 `<meta name="description">`. Search the file for the old number before you commit.
+
+## Open source page (`projects.html`)
+
+The page argues one idea: in each project a model proposes and something it can't talk its way past
+decides. The hero's gate console draws that as three lanes (proposal, gate, outcome). Each project
+section has copy on one side and one small working specimen on the other: Tandem's quick add, an
+Ennead order meeting its rules, and a Withsay receipt with three verdicts. Facts come only from each
+project's own README and site. Each project's own site lives at `rushabh.info/<repo>/` (GitHub Pages
+project sites), so never add a folder named `tandem.ai`, `ennead.ai` or `withsay.ai` to this repo.
+The homepage links to it from the nav and the contact row. To add a project, add a lane, a section and a
+fact in the hero row, and update the counts in the copy and `<meta name="description">`.
 
 ## Content sources and facts
 
