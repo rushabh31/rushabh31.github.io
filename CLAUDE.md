@@ -27,7 +27,8 @@ recommendations come from Rushabh's résumé and profile. Never invent content (
 | `old-index.html` | The previous homepage, kept as a backup. Don't edit it, don't link to it from the new page. |
 | `CNAME` | `rushabh.info`. Never change or delete it, or the custom domain breaks. |
 | `css/Chasing.ttf`, `css/BeautyDemo.ttf` | The two display fonts used by `index.html` and `resume.html`. |
-| `images/logo/avatar.png` | Favicon. |
+| `images/logo/favicon.svg`, `images/logo/apple-touch-icon.png`, `favicon.ico` | The site icon: a hand-lettered white R with the pink hero underline on navy. Every page links all three. `images/logo/avatar.png` is the illustrated portrait, no longer the favicon. |
+| `images/social/og-card.png` | The 1200 x 630 link preview card (Open Graph and X). Each page's icon links and `og:`/`twitter:` meta tags sit on **one line, line 8**, so the color tokens stay on lines 20 to 49; keep them on that one line. Absolute URLs, because link scrapers need them. |
 | `images/projects/` | Each project's animated README banner, dark and light (`*-dark.*`, `*-light.*`), copied from its repo's `assets/`, plus `tandem-*-still.webp`, a still frame of Tandem's GIF shown under reduced motion. `projects.html` shows the one that matches the site theme. |
 | `tailwind.css`, `js/`, the rest of `css/` and `images/` | Assets used only by `old-index.html`. Leave them in place. |
 
